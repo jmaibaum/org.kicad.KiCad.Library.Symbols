@@ -17,8 +17,8 @@ modules:
     sources:
       - type: git
         url: https://gitlab.com/kicad/libraries/kicad-symbols.git
-        commit: 9280a937942c74c7d6fd5148a2d49ee7d87773d1
-        tag: 10.0.8-rc1
+        commit: d977e940d1cf4439f303c7b7b0c584503090e8fa
+        tag: 10.0.9-rc1
         x-checker-data:
           type: json
           url: https://gitlab.com/api/v4/projects/kicad%2Flibraries%2Fkicad-symbols/repository/tags
